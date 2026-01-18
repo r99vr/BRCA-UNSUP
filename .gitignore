@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+.venv312/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Data & outputs
+data/
+patches/
+runs/
+artifacts/
+
+# Heavy files
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Generated visuals
+figures/
+images/
+# Large exploratory notebooks
+**/05_visual_inspection.ipynb
